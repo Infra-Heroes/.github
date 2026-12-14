@@ -1,12 +1,6 @@
-# InfraHeroes UG (haftungsbeschränkt) i.G. 🦸
+# InfraHeroes UG (haftungsbeschränkt) 🦸
 
 > *You write the app. We handle the rest.*
-
-**NanoStack** is a German-made cloud platform that runs your containers as isolated
-Firecracker MicroVMs — not just namespaces and cgroups. Think Fly.io or Render,
-but with hardware-level tenant isolation and no US data leaving the country.
-
----
 
 ## Ship in 60 seconds
 
@@ -28,7 +22,7 @@ Containers share a kernel. That's the problem.
 
 One compromised dependency, one misconfigured process — and every tenant on that host is a potential victim. We don't think that's a good trade-off, even at small scale.
 
-Every workload on NanoStack runs in its **own Firecracker MicroVM** — a separate kernel, a separate network stack, a separate trust boundary. And because Firecracker was built for exactly this, cold starts are **under 20 ms**. Scale-to-zero actually makes sense.
+Every workload runs in its **own Firecracker MicroVM** — a separate kernel, a separate network stack, a separate trust boundary. And because Firecracker was built for exactly this, cold starts are **under 20 ms**. Scale-to-zero actually makes sense.
 
 ```
  your image
